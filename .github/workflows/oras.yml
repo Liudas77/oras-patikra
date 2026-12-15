@@ -1,7 +1,8 @@
 name: Oro testai
-on: push
+on:
   push:
   pull_request:
+
 
 jobs:
   testai:
@@ -11,3 +12,4 @@ jobs:
       - name: Paleisti testą
         run: ./oras-testas.sh
         working-directory: failai
+ 
