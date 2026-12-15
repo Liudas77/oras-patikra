@@ -1,5 +1,7 @@
 name: Oro testai
 on: push
+  push:
+  pull_request:
 
 jobs:
   testai:
