@@ -3,7 +3,6 @@ on:
   push:
   pull_request:
 
-
 jobs:
   testai:
     runs-on: ubuntu-latest
@@ -12,4 +11,3 @@ jobs:
       - name: Paleisti testą
         run: ./oras-testas.sh
         working-directory: failai
- 
